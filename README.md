@@ -35,9 +35,10 @@
 | :--- | :--- | :--- |
 | 🏠 [**HomePort**](https://github.com/0xkaka/homeport) <img src="https://img.shields.io/github/stars/0xkaka/homeport?style=flat-square&label=%E2%98%85&color=F59E0B" alt="Stars" /> | `HTML` `JavaScript` `Clash` `Sing-box` `Surge` | 纯前端一键把机场改造成固定静态住宅 IP 出口，保护 Claude / Google / Stripe 免触发风控，不上传任何凭据（[在线一键生成器](https://0xkaka.github.io/homeport/)） |
 | 🌐 [**VPS叮 IP 实验室**](https://vpsding.com/ip/) <img src="https://img.shields.io/badge/Live-32%20%E6%BA%90%E8%9E%8D%E5%90%88-10B981?style=flat-square" alt="Live" /> | `Python` `DNSBL` `BGP` `RDAP` `WebRTC` | 免费在线 32 源 IP 纯净度综合评分（AbuseIPDB + 9 实时 DNSBL + 6 大外部风控站 + 同 `/24` 邻居污染）与 **Claude 20 域名分流一致性检测** |
-| 📡 [**VPS叮 实时监控**](https://vpsding.com/) <img src="https://img.shields.io/badge/Live-25%20%E5%AE%B6%20%C2%B7%20900%2B-6344D6?style=flat-square" alt="Live" /> | `FastAPI` `SQLite` `SSE` `Telegram Bot` | 每分钟监控 25 家主流 VPS 商家官网库存、历史售罄耗时与官方优惠码，支持 TG Bot / Web Push 秒级补货提醒 |
+| 🔍 [**claude-ip-check**](https://github.com/0xkaka/claude-ip-check) <img src="https://img.shields.io/github/stars/0xkaka/claude-ip-check?style=flat-square&label=%E2%98%85&color=F59E0B" alt="Stars" /> | `Python` `Shell` `CLI` `MIT` | 零依赖终端 **Claude IP 检测与 32 源纯净度自查工具**（`curl -sL vpsding.com/check`），同步校验时区对齐、IPv6 防漏与 Claude 域名连通性 |
+| 📡 [**VPS叮 实时监控**](https://vpsding.com/) <img src="https://img.shields.io/badge/Live-24%20%E5%AE%B6%20%C2%B7%201000%2B-6344D6?style=flat-square" alt="Live" /> | `FastAPI` `SQLite` `SSE` `Telegram Bot` | 每分钟监控 24 家主流 VPS 商家 1,000+ 套餐官网库存、历史售罄耗时与官方优惠码，支持 TG Bot / Web Push 秒级补货提醒 |
 | 🤖 [**home-egress-skill**](https://github.com/0xkaka/home-egress-skill) <img src="https://img.shields.io/github/stars/0xkaka/home-egress-skill?style=flat-square&label=%E2%98%85&color=F59E0B" alt="Stars" /> | `Python` `Agent Skill` `CLI` `MIT` | 面向 Claude Code / Cursor / Codex 等 AI Agent 的零依赖家宽出口核验 CLI、跨会话 IP 漂移台账审计与私有代理配置导出工具 |
-| 📖 [**vps-guide**](https://github.com/0xkaka/vps-guide) <img src="https://img.shields.io/github/stars/0xkaka/vps-guide?style=flat-square&label=%E2%98%85&color=F59E0B" alt="Stars" /> | `VPS` `CN2 GIA` `CMIN2` `9929` `ISP` | 2026 三网优化 VPS 选购指南、双 ISP 家宽 / Claude / TikTok 专用节点推荐与 25 家商家实时补货导航 |
+| 📖 [**vps-guide**](https://github.com/0xkaka/vps-guide) <img src="https://img.shields.io/github/stars/0xkaka/vps-guide?style=flat-square&label=%E2%98%85&color=F59E0B" alt="Stars" /> | `VPS` `CN2 GIA` `CMIN2` `9929` `ISP` | 2026 **VPS 补货监控**指南、搬瓦工 / DMIT / 绿云实时库存导航、Telegram 补货频道汇总与双 ISP / Claude 选机清单 |
 
 ---
 
