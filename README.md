@@ -39,6 +39,7 @@
 | 📡 [**VPS叮 实时监控**](https://vpsding.com/) <img src="https://img.shields.io/badge/Live-24%20%E5%AE%B6%20%C2%B7%201000%2B-6344D6?style=flat-square" alt="Live" /> | `FastAPI` `SQLite` `SSE` `Telegram Bot` | 每分钟监控 24 家主流 VPS 商家 1,000+ 套餐官网库存、历史售罄耗时与官方优惠码，支持 TG Bot / Web Push 秒级补货提醒 |
 | 🤖 [**home-egress-skill**](https://github.com/0xkaka/home-egress-skill) <img src="https://img.shields.io/github/stars/0xkaka/home-egress-skill?style=flat-square&label=%E2%98%85&color=F59E0B" alt="Stars" /> | `Python` `Agent Skill` `CLI` `MIT` | 面向 Claude Code / Cursor / Codex 等 AI Agent 的零依赖家宽出口核验 CLI、跨会话 IP 漂移台账审计与私有代理配置导出工具 |
 | 📖 [**vps-guide**](https://github.com/0xkaka/vps-guide) <img src="https://img.shields.io/github/stars/0xkaka/vps-guide?style=flat-square&label=%E2%98%85&color=F59E0B" alt="Stars" /> | `VPS` `CN2 GIA` `CMIN2` `9929` `ISP` | 2026 **VPS 补货监控**指南、搬瓦工 / DMIT / 绿云实时库存导航、Telegram 补货频道汇总与双 ISP / Claude 选机清单 |
+| ☁️ [**Cfpilot-guide**](https://github.com/0xkaka/Cfpilot-guide) <img src="https://img.shields.io/github/stars/0xkaka/Cfpilot-guide?style=flat-square&label=%E2%98%85&color=F59E0B" alt="Stars" /> | `Cloudflare Pages` `CFPilot` `VLESS` `DNSHE` | 2026 **CFPilot + Cloudflare Pages 免费节点搭建零基础攻略**：0 元免信用卡、API Token 最小权限、优选 IP、DNSHE 免费域名摆脱 `pages.dev` 阻断与 VPS 落地解锁 |
 
 ---
 
