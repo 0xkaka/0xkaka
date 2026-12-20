@@ -20,7 +20,7 @@
 
 ### 👋 关于我 / About Me
 
-- 🚀 **独立开发者 & 开源工具作者**：打造并持续维护 [**VPS叮 (vpsding.com)**](https://vpsding.com/) 与近千星开源项目 [**HomePort**](https://github.com/0xkaka/homeport)
+- 🚀 **独立开发者 & 开源工具作者**：打造并持续维护 [**VPS叮 (vpsding.com)**](https://vpsding.com/) 与千星开源项目 [**HomePort**](https://github.com/0xkaka/homeport)
 - 🛡️ **多源 IP 风控与反欺诈检测**：构建免费 **32 源融合 IP 纯净度实验室**（[**vpsding.com/ip/**](https://vpsding.com/ip/)），融合 AbuseIPDB 高危库、9 大实时 DNSBL、6 大外部风控站（Scamalytics / ProxyCheck / IP-API / IPQuery / StopForumSpam / Shodan）及同 `/24` 网段邻居污染扫描
 - 🏠 **住宅家宽出口与代理分流**：专注 Clash / Mihomo / Shadowrocket / Surge / Loon / Sing-box 静态住宅链式代理方案，专治 Claude / Google / Stripe 出口跳动与风控验证，并维护零依赖 Python Agent Skill [**home-egress-skill**](https://github.com/0xkaka/home-egress-skill)
 - 📡 **全球 VPS 监控与优化线路研究**：每分钟实时追踪 25 家主流 VPS 商家 900+ 套餐库存、官方循环优惠码及三网优化线路（CN2 GIA / CUII 9929 / CMIN2 / 双 ISP 原生家宽），联动 [**@vpsding**](https://t.me/vpsding) 频道秒级播报
@@ -34,6 +34,7 @@
 | 项目 / 工具 | 技术栈 | 核心功能与简介 |
 | :--- | :--- | :--- |
 | 🏠 [**HomePort**](https://github.com/0xkaka/homeport) <img src="https://img.shields.io/github/stars/0xkaka/homeport?style=flat-square&label=%E2%98%85&color=F59E0B" alt="Stars" /> | `HTML` `JavaScript` `Clash` `Sing-box` `Surge` | 纯前端一键把机场改造成固定静态住宅 IP 出口，保护 Claude / Google / Stripe 免触发风控，不上传任何凭据（[在线一键生成器](https://0xkaka.github.io/homeport/)） |
+| ⚡ [**cf-node-launcher**](https://github.com/0xkaka/cf-node-launcher) <img src="https://img.shields.io/github/stars/0xkaka/cf-node-launcher?style=flat-square&label=%E2%98%85&color=F59E0B" alt="Stars" /> | `Python` `Cloudflare Pages` `EdgeTunnel` `Agent Skill` | 零依赖 Cloudflare Pages EdgeTunnel 一键节点部署 & 自动淘真反代家宽 ProxyIP 工具，含中文 Web 控制台、CLI 与 `SKILL.md`（[在线体验版](https://cf-edge-kit.pages.dev)） |
 | 🌐 [**VPS叮 IP 实验室**](https://vpsding.com/ip/) <img src="https://img.shields.io/badge/Live-32%20%E6%BA%90%E8%9E%8D%E5%90%88-10B981?style=flat-square" alt="Live" /> | `Python` `DNSBL` `BGP` `RDAP` `WebRTC` | 免费在线 32 源 IP 纯净度综合评分（AbuseIPDB + 9 实时 DNSBL + 6 大外部风控站 + 同 `/24` 邻居污染）与 **Claude 20 域名分流一致性检测** |
 | 🔍 [**claude-ip-check**](https://github.com/0xkaka/claude-ip-check) <img src="https://img.shields.io/github/stars/0xkaka/claude-ip-check?style=flat-square&label=%E2%98%85&color=F59E0B" alt="Stars" /> | `Python` `Shell` `CLI` `MIT` | 零依赖终端 **Claude IP 检测与 32 源纯净度自查工具**（`curl -sL vpsding.com/check`），同步校验时区对齐、IPv6 防漏与 Claude 域名连通性 |
 | 📡 [**VPS叮 实时监控**](https://vpsding.com/) <img src="https://img.shields.io/badge/Live-24%20%E5%AE%B6%20%C2%B7%201000%2B-6344D6?style=flat-square" alt="Live" /> | `FastAPI` `SQLite` `SSE` `Telegram Bot` | 每分钟监控 24 家主流 VPS 商家 1,000+ 套餐官网库存、历史售罄耗时与官方优惠码，支持 TG Bot / Web Push 秒级补货提醒 |
